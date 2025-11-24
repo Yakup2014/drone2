@@ -20,7 +20,7 @@ string ucusGuvenligiKontrol(int yuk, int hiz, int yukseklik) {
         mesaj = "Ağır yük, uçamaz!";
     } else if (pilSeviyesi < 20) {
         mesaj = "Pil seviyesi düşük, uçuş güvensiz!";
-    } else if (hiz > 120 || yukseklik > 500) {
+    } else if (hiz > 50 || yukseklik > 700) {
         mesaj = "Radar dışı, uçuş güvensiz!";
     } else {
         mesaj = "Uçuş güvenli, yapılabilir!";
@@ -44,4 +44,5 @@ int main() {
     cout << ucusGuvenligiKontrol(50, 189, 789) << endl << endl;
 
     return 0;
+
 }
